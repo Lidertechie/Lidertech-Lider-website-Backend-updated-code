@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>New Career Application</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color:#f4f6f8; padding:20px;">
+
+<div style="max-width:700px; margin:auto; background:#ffffff; padding:25px; border-radius:6px;">
+
+    <h2 style="color:#c0392b;">🚨 New Career Application Received</h2>
+
+    <p>
+        A new candidate has applied through the Careers page.
+    </p>
+
+    <h3 style="color:#34495e;">👤 Applicant Details</h3>
+
+    <table width="100%" cellpadding="8" cellspacing="0" border="1"
+           style="border-collapse: collapse; border-color:#dddddd;">
+        <tr>
+            <td><strong>Name</strong></td>
+            <td th:text="${name}">Name</td>
+        </tr>
+        <tr>
+            <td><strong>Email</strong></td>
+            <td th:text="${email}">email@example.com</td>
+        </tr>
+        <tr>
+            <td><strong>Phone</strong></td>
+            <td th:text="${phone}">9999999999</td>
+        </tr>
+        <tr>
+            <td><strong>State</strong></td>
+            <td th:text="${state}">State</td>
+        </tr>
+        <tr>
+            <td><strong>Employment Status</strong></td>
+            <td th:text="${employmentStatus}">Status</td>
+        </tr>
+        <tr>
+            <td><strong>Education</strong></td>
+            <td th:text="${education}">Education</td>
+        </tr>
+    </table>
+
+    <p style="margin-top:20px;">
+        Please log in to the admin panel to review this application.
+    </p>
+
+</div>
+
+</body>
+</html>

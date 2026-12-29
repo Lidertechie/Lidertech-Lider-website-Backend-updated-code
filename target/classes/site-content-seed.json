@@ -1,0 +1,1033 @@
+{
+  "products": [
+    {
+      "slug": "school-lms",
+      "name": "impulz SLMS – AI-Powered School LMS + ERP",
+      "group": "impulz",
+      "category": "School learning and ERP",
+      "description": "impulz SLMS is an integrated, AI-powered school administration and learning management platform developed by LIDER Technology Solutions. It connects students, parents, guardians, teachers, school leaders and administrative teams through a unified digital platform.",
+      "logo": "01-impulz-slms.png",
+      "features": [
+        "School Dashboard & Command Centre",
+        "Student Management & Admissions",
+        "Academic Management",
+        "AI Learning Suite",
+        "Teacher Portal & AI Teacher Copilot",
+        "Learning Content & Homework",
+        "Examination & Assessment Management",
+        "Competitive Examination Preparation",
+        "Results, Report Cards & Learning Analytics",
+        "Attendance Management",
+        "Leave Management",
+        "Fees, Payments & Scholarships",
+        "Finance & Accounts",
+        "Staff Management & Human Resources",
+        "Timetable & Scheduling",
+        "Library & Librarian Management",
+        "Transport Management",
+        "Meetings & Collaboration",
+        "Parent & Guardian Portal",
+        "Student Health & Wellbeing",
+        "School Communication & Notifications",
+        "School Events & Student Activities",
+        "Gate Security & Visitor Management",
+        "Help Centre & Support Desk",
+        "Administration & Security",
+        "Web & Mobile Access"
+      ],
+      "aliases": [
+        "slms",
+        "school",
+        "smart learning management system",
+        "LMS",
+        "ERP",
+        "AI",
+        "school management"
+      ],
+      "path": "/products/portfolio/school-lms",
+      "tagline": "Momentum of Smart Learning",
+      "longDescription": "Designed to support the complete school lifecycle, impulz SLMS brings admissions, academics, teaching, assessments, finance, human resources, student welfare, transportation, libraries and communication into one connected system. Role-based access, web and mobile applications, dashboards and digital workflows help schools reduce paperwork, improve coordination and support personalised learning.",
+      "featureDetails": {
+        "School Dashboard & Command Centre": "Role-based dashboards bring together academic performance, attendance, finances, activities, pending approvals and operational insights.",
+        "Student Management & Admissions": "Manage enquiries, enrolment, profiles, family and guardian relationships, class allocation, promotion, alumni records and student history.",
+        "Academic Management": "Organise academic years, classes, sections, subjects, curricula, learning outcomes, records, holidays and assessment criteria.",
+        "AI Learning Suite": "Personalised learning assistance, doubt solving, study planning, performance coaching, writing, career guidance, speech practice, test preparation, leadership insights and language and content settings.",
+        "Teacher Portal & AI Teacher Copilot": "Support lesson planning, curriculum mapping, learning outcomes, teaching materials, AI content creation, assessment generation and classroom management.",
+        "Learning Content & Homework": "Organise learning materials, study resources, homework and activities through dedicated teacher and learner views.",
+        "Examination & Assessment Management": "Manage examinations, schedules, question banks, AI-generated question papers, mock tests, marks, evaluations and result publication.",
+        "Competitive Examination Preparation": "Support AI-assisted practice and mock examinations with dedicated JEE and NEET preparation tools.",
+        "Results, Report Cards & Learning Analytics": "Track progress, subject performance, rankings, report cards, learning gaps, remedial support and holistic progress assessments.",
+        "Attendance Management": "Maintain student and staff registers, attendance calendars, monitoring and role-specific reports.",
+        "Leave Management": "Handle student and staff leave applications, approvals, balances, permissions and reports.",
+        "Fees, Payments & Scholarships": "Manage fee structures, online and offline payments, receipts, fee status, scholarships, discounts, approvals and refunds.",
+        "Finance & Accounts": "Monitor financial activity, expenses, approvals, summaries and accounting workflows.",
+        "Staff Management & Human Resources": "Maintain staff directories, employee records, teacher allocations, HR information, performance reviews, payroll and payslip access.",
+        "Timetable & Scheduling": "Create class timetables, teacher schedules and academic scheduling configurations.",
+        "Library Management": "Maintain book catalogues, issue and return books, track borrowing and manage library fines.",
+        "Transport Management": "Manage vehicles, routes, student transport allocations, trip attendance and transport billing.",
+        "Meetings & Collaboration": "Support virtual classes, teacher meetings, staff meetings and collaborative sessions.",
+        "Parent & Guardian Portal": "Give families access to academic information, attendance, fees, results, notices, leave requests and relevant student services.",
+        "Student Health & Wellbeing": "Maintain health records, counselling information, special education support, care alerts, referrals, support plans and emergency health access.",
+        "School Communication & Notifications": "Share notices, announcements, reminders and personalised notifications. Review action confirmations and important updates in notification panels.",
+        "School Events & Student Activities": "Coordinate school events, student activities, speaking clubs and result celebrations.",
+        "Front Office & Visitor Management": "Manage visitors, enquiries, front office activities, authorised student pickup and school security incidents.",
+        "Help Centre & Support Desk": "Provide help resources, support requests and school service assistance through dedicated support areas.",
+        "Administration & Security": "Manage school settings, campuses, multiple schools, roles, permissions, system settings, approvals and audit records.",
+        "Web & Mobile Access": "Provide role-based web and mobile access to relevant services and updates where supported.",
+        "Library & Librarian Management": "Manage book catalogues, circulation, reservations, overdue returns and librarian workflows.",
+        "Gate Security & Visitor Management": "Record visitors, manage entry approvals and maintain gate movement logs for school security teams."
+      },
+      "sections": [
+        {
+          "title": "AI Learning Suite · AI Learning Companion",
+          "text": "Personalised learning assistance."
+        },
+        {
+          "title": "AI Learning Suite · AI Doubt Solver",
+          "text": "Help students understand academic questions and concepts."
+        },
+        {
+          "title": "AI Learning Suite · AI Study Planner",
+          "text": "Organise study schedules and learning goals."
+        },
+        {
+          "title": "AI Learning Suite · AI Performance Coach",
+          "text": "Identify learning gaps and support improvement."
+        },
+        {
+          "title": "AI Learning Suite · AI Writing Assistant",
+          "text": "Support writing practice and language development."
+        },
+        {
+          "title": "AI Learning Suite · AI Career Guide",
+          "text": "Explore career pathways and educational options."
+        },
+        {
+          "title": "AI Learning Suite · AI Speech Coach",
+          "text": "Support speaking and communication practice."
+        },
+        {
+          "title": "AI Learning Suite · AI Test Preparation",
+          "text": "Practise questions and prepare for assessments."
+        },
+        {
+          "title": "AI Learning Suite · AI Command Centre",
+          "text": "Provide school leadership with AI usage and learning insights."
+        },
+        {
+          "title": "AI Learning Suite · Language & Content Settings",
+          "text": "Manage AI language and content preferences."
+        },
+        {
+          "title": "Why choose impulz SLMS?",
+          "text": "Integrated school management brings academic and operational activities together. AI-powered learning supports students and teachers. Role-based access, connected communication and digital approvals help teams coordinate. Dashboards and reports support decisions, while multi-school management organises schools and campuses on a common platform."
+        },
+        {
+          "title": "Empower your school. Personalise learning. Connect your community.",
+          "text": "Discover impulz SLMS by LIDER Technology Solutions, where intelligent learning tools and connected school management support education."
+        }
+      ]
+    },
+    {
+      "slug": "college-lms",
+      "name": "Impulz College LMS + ERP",
+      "group": "impulz",
+      "category": "Higher education",
+      "description": "Impulz College LMS + ERP is an AI-powered platform for colleges to manage teaching, student records and campus administration in one workspace. It connects learning activities with everyday ERP operations from admissions through academic reporting.",
+      "logo": "01-impulz-slms.png",
+      "features": [
+        "Admissions and student lifecycle",
+        "Courses, subjects and timetables",
+        "Learning materials and AI assistance",
+        "Attendance and faculty management",
+        "Examinations, assessments and results",
+        "Fees, finance and accounting",
+        "Library and transport management",
+        "Student and parent communication",
+        "Reports and dashboards",
+        "Role-based access and web and mobile applications"
+      ],
+      "aliases": [
+        "college",
+        "higher education",
+        "LMS",
+        "ERP"
+      ],
+      "sections": [
+        {
+          "title": "For colleges",
+          "text": "Bring academic planning, faculty work, student learning and administration together. AI-powered assistance and reporting help teams review progress and manage routine workflows."
+        }
+      ],
+      "path": "/products/portfolio/college-lms"
+    },
+    {
+      "slug": "organisation-lms",
+      "name": "Impulz Organisation LMS + ERP",
+      "group": "impulz",
+      "category": "Organisational learning",
+      "description": "Impulz Organisation LMS + ERP is an AI-powered workplace learning platform for employee training, assessments, knowledge sharing, learning delivery and reporting. It brings learning and related administrative workflows into one workspace.",
+      "logo": "01-impulz-slms.png",
+      "features": [
+        "Employee training",
+        "Assessments and learning evaluations",
+        "Knowledge base",
+        "Learning materials and delivery",
+        "AI-powered learning assistance",
+        "Progress and completion tracking",
+        "Reports and dashboards",
+        "Integrated ERP administration"
+      ],
+      "aliases": [
+        "organisation",
+        "organization",
+        "workplace learning",
+        "employee training",
+        "LMS",
+        "ERP"
+      ],
+      "sections": [
+        {
+          "title": "Workplace learning",
+          "text": "Organisations can share learning resources, organise employee training and assess understanding. Reports help teams review progress and learning outcomes."
+        }
+      ],
+      "path": "/products/portfolio/organisation-lms"
+    },
+    {
+      "slug": "sscprep",
+      "name": "IMPULZ SSCPrep",
+      "group": "impulz",
+      "category": "SSC exam preparation",
+      "description": "A comprehensive AI-powered online learning and exam-preparation platform for SSC aspirants, available on web and mobile. Students can track progress, identify weak areas and improve exam readiness.",
+      "logo": "04-impulz-sscprep.png",
+      "tagline": "Your Rank Begins with impulz SSCPrep.",
+      "features": [
+        "AI-powered study assistance",
+        "Practice tests",
+        "Mock exams",
+        "Animated learning videos",
+        "Study materials",
+        "Previous-year questions",
+        "Mind maps",
+        "Personalized performance reports"
+      ],
+      "aliases": [
+        "ssc",
+        "CGL",
+        "CHSL",
+        "MTS",
+        "GD",
+        "CPO",
+        "JE",
+        "stenographer",
+        "selection post"
+      ],
+      "sections": [
+        {
+          "title": "SSC exam guide",
+          "text": "The Staff Selection Commission conducts recruitment examinations for posts in central government departments and organisations. The exam, qualification requirements and selection stages depend on the post and the current notification."
+        },
+        {
+          "title": "CGL · Combined Graduate Level",
+          "text": "Recruitment for various Group B and Group C posts, including assistants, auditors and inspectors. Review the current notice for post-specific eligibility and tier requirements."
+        },
+        {
+          "title": "CHSL · Combined Higher Secondary Level",
+          "text": "Recruitment for posts such as lower division clerks, junior secretariat assistants and data entry operators. The notice sets the educational and skill-test requirements."
+        },
+        {
+          "title": "MTS and Havaldar",
+          "text": "Recruitment for Multi-Tasking Staff and Havaldar posts. Havaldar selection also includes physical tests as specified in the notice."
+        },
+        {
+          "title": "Constable GD",
+          "text": "Recruitment for general duty constables in central forces and related posts listed in the notice. Physical and medical stages may apply."
+        },
+        {
+          "title": "CPO · Sub-Inspector",
+          "text": "Recruitment for Sub-Inspector posts in Delhi Police and Central Armed Police Forces. The notification describes the computer-based and physical stages."
+        },
+        {
+          "title": "Junior Engineer and specialised exams",
+          "text": "SSC also conducts Junior Engineer, Stenographer, Selection Post and Combined Hindi Translators examinations. Subject, skill and qualification requirements differ by examination and post."
+        },
+        {
+          "title": "Study focus",
+          "text": "Common areas across several SSC exams include reasoning, general awareness, quantitative aptitude and English. Technical papers and skill tests require exam-specific preparation. Always check the latest official syllabus."
+        }
+      ],
+      "resources": [
+        {
+          "title": "SSC official website and notices",
+          "url": "https://ssc.gov.in/"
+        },
+        {
+          "title": "Scheme of Examination",
+          "url": "https://ssc.gov.in/for-candidates/scheme-of-examination"
+        },
+        {
+          "title": "Examination Calendar",
+          "url": "https://ssc.gov.in/for-candidates/examination-calendar"
+        }
+      ],
+      "reviewNote": "Confirm which SSC exams the product supports before publishing exam-specific availability claims.",
+      "path": "/products/portfolio/sscprep"
+    },
+    {
+      "slug": "smartprep",
+      "name": "iMPULZ TNPSC SmartPrep",
+      "group": "impulz",
+      "category": "TNPSC exam preparation",
+      "description": "iMPULZ TNPSC SmartPrep is a bilingual digital learning and examination preparation platform designed for TNPSC aspirants. It brings structured study materials, current affairs, previous-year questions, mock examinations, practice tests, daily tests, mind maps and AI-assisted learning into one platform. Available on web, Android and iOS, SmartPrep helps students prepare in English and Tamil, track performance and strengthen exam readiness.",
+      "logo": "23-impulz-tnpsc-smartprep.png",
+      "features": [
+        "TNPSC syllabus and subject-based learning",
+        "Mock tests and timed practice examinations",
+        "Question bank with answers and explanations",
+        "Daily tests and current affairs",
+        "AI-generated practice questions",
+        "Study materials and mind maps",
+        "Performance tracking and results",
+        "English and Tamil support",
+        "Subscription plans and administration portal",
+        "Web, Android and iOS"
+      ],
+      "aliases": [
+        "TNPSC",
+        "SmartPrep",
+        "Tamil",
+        "English",
+        "AI",
+        "web",
+        "Android",
+        "iOS"
+      ],
+      "tagline": "Master the Material. Command the Exam.",
+      "path": "/products/portfolio/smartprep",
+      "sections": [
+        {
+          "title": "TNPSC exam guide",
+          "text": "The Tamil Nadu Public Service Commission conducts competitive examinations for state government recruitment. Posts, eligibility and selection stages vary by notification."
+        },
+        {
+          "title": "Group I",
+          "text": "Combined Civil Services Group I recruitment covers notified senior state services posts. Plan for the stages specified in the current scheme, including preliminary and main examinations and interview where applicable."
+        },
+        {
+          "title": "Group II and IIA",
+          "text": "These Combined Civil Services examinations cover various notified state service posts. Check the current scheme for the applicable stages and main examination requirements."
+        },
+        {
+          "title": "Group IV",
+          "text": "Group IV includes various notified posts such as junior assistants. Review the current notice for eligible posts, qualifications and examination requirements."
+        },
+        {
+          "title": "Suggested study approach",
+          "text": "Use the official syllabus to plan general studies, aptitude and language preparation as applicable. Combine English and Tamil study with current affairs, previous questions and timed practice."
+        }
+      ],
+      "resources": [
+        {
+          "title": "TNPSC · Official website",
+          "url": "https://www.tnpsc.gov.in/"
+        },
+        {
+          "title": "TNPSC · Syllabi",
+          "url": "https://www.tnpsc.gov.in/English/Syllabus.html"
+        },
+        {
+          "title": "TNPSC · Examination schemes",
+          "url": "https://www.tnpsc.gov.in/English/scheme.html"
+        }
+      ],
+      "reviewNote": "Confirm which TNPSC groups and subjects are included in SmartPrep before publication."
+    },
+    {
+      "slug": "uniserv",
+      "name": "IMPULZ UniServ",
+      "group": "impulz",
+      "category": "TNUSRB exam preparation",
+      "description": "A comprehensive digital exam preparation platform for Tamil Nadu Uniformed Services Recruitment Board (TNUSRB) aspirants preparing for Sub Inspector, Police Constable, Jail Warder and Fireman examinations. Available on web and mobile, it helps candidates strengthen their knowledge, identify weak areas and track exam readiness.",
+      "logo": "05-impulz-uniserv.png",
+      "features": [
+        "Sub Inspector (SI), Police Constable (PC), Jail Warder and Fireman",
+        "Syllabus-based study materials",
+        "Previous-year questions",
+        "Practice tests and mock exams",
+        "AI-powered learning assistance",
+        "Bilingual content",
+        "Personalized performance analysis"
+      ],
+      "aliases": [
+        "tnusrb",
+        "tnursb",
+        "police",
+        "web",
+        "mobile"
+      ],
+      "path": "/products/portfolio/uniserv",
+      "tagline": "Your Uniformed Services Exam Preparation Partner.",
+      "sections": [
+        {
+          "title": "TNUSRB exam guide",
+          "text": "The Tamil Nadu Uniformed Services Recruitment Board conducts recruitment for uniformed services. The notification for each post sets eligibility, examination stages and physical standards."
+        },
+        {
+          "title": "Sub Inspector · SI",
+          "text": "Prepare for the written examination with general knowledge and psychology practice. Departmental and technical streams may have different subjects and stages. Check the relevant notification."
+        },
+        {
+          "title": "Police Constable · PC",
+          "text": "Grade II Police Constable recruitment is part of the board’s uniformed services recruitment. Review the notified written syllabus and physical selection requirements."
+        },
+        {
+          "title": "Jail Warder and Fireman",
+          "text": "Grade II Jail Warder and Fireman posts have their own notified requirements. Use role-specific notices to plan written and physical preparation."
+        },
+        {
+          "title": "Suggested study approach",
+          "text": "Build a timetable around the current syllabus, practise previous papers and review weak areas through timed mock tests. Check official notices for language eligibility, physical tests and any interview or other stages."
+        }
+      ],
+      "resources": [
+        {
+          "title": "TNUSRB · Recruitment notices",
+          "url": "https://www.tnusrb.tn.gov.in/"
+        },
+        {
+          "title": "Tamil Nadu government · TNUSRB job profiles",
+          "url": "https://tamilnaducareerservices.tn.gov.in/vle/moredetails/12"
+        }
+      ],
+      "reviewNote": "Confirm the current post-wise syllabus and selection stages before publishing exam-specific coverage."
+    },
+    {
+      "slug": "medjee",
+      "name": "iMPULZ MedJeeAI",
+      "group": "impulz",
+      "category": "NEET / JEE / JEE Advanced preparation",
+      "description": "iMPULZ MedJeeAI is a web and mobile exam-preparation platform for students preparing for NEET, JEE Main and JEE Advanced. Students can study a syllabus topic, practise questions, take timed mock exams and review their answers. Performance reports show marks, accuracy and time spent by subject and chapter, helping students decide what to revise next. AI tutoring, mind maps and animated lessons offer additional ways to explore a topic.",
+      "logo": "22-impulz-medjeeai.webp",
+      "features": [
+        "Syllabus-aligned study materials",
+        "Question practice",
+        "Timed mock exams",
+        "Answer review",
+        "Marks, accuracy and time reports by subject and chapter",
+        "AI tutoring",
+        "Mind maps",
+        "Animated lessons",
+        "Web and mobile applications"
+      ],
+      "aliases": [
+        "MEDJEE",
+        "MedJeeAI",
+        "NEET",
+        "JEE Main",
+        "JEE Advanced"
+      ],
+      "sections": [
+        {
+          "title": "NEET UG · Medical entrance",
+          "text": "NEET UG is a national entrance examination for undergraduate medical education and other courses as specified in the official bulletin. Preparation centres on Physics, Chemistry and Biology."
+        },
+        {
+          "title": "JEE Main · Engineering",
+          "text": "JEE Main Paper 1 is used for undergraduate B.E./B.Tech admissions and covers Mathematics, Physics and Chemistry. Architecture and planning have separate papers and requirements."
+        },
+        {
+          "title": "JEE Advanced · IIT admission",
+          "text": "JEE Advanced assesses candidates for IIT undergraduate programmes. The 2026 examination required both papers, each covering Physics, Chemistry and Mathematics. Check the current official eligibility and examination rules."
+        },
+        {
+          "title": "Subject and chapter practice",
+          "text": "Study syllabus topics, practise questions and take timed mock tests. Review marks, accuracy and time spent by subject and chapter to identify revision priorities."
+        },
+        {
+          "title": "AI-supported revision",
+          "text": "AI tutoring, mind maps and animated lessons offer additional ways to explore topics. Use explanations alongside the official syllabus and review your answers after each test."
+        }
+      ],
+      "path": "/products/portfolio/medjee",
+      "resources": [
+        {
+          "title": "NTA · NEET UG syllabus",
+          "url": "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/"
+        },
+        {
+          "title": "NTA · JEE Main syllabus",
+          "url": "https://jeemain.nta.nic.in/document/syllabus-2026/"
+        },
+        {
+          "title": "JEE Advanced · Official website",
+          "url": "https://jeeadv.ac.in/"
+        },
+        {
+          "title": "JEE Advanced · 2026 information brochure",
+          "url": "https://jeeadv.ac.in/documents/IBEnglish_2026.pdf"
+        }
+      ],
+      "reviewNote": "The linked 2026 documents are reference material. Check the latest official bulletin for dates, eligibility, pattern and syllabus before publication."
+    },
+    {
+      "slug": "vanjal",
+      "name": "Vanjal Kutties",
+      "group": "impulz",
+      "category": "Kids Games & Learning",
+      "description": "Vanjal Kutties is a bilingual learning adventure for children aged 3–12, combining Tamil and English education, interactive games, stories, rewards, and parental controls in one engaging app.",
+      "logo": "21-vanjal-kutties.png",
+      "features": [
+        "Tamil & English Learning",
+        "Interactive Brain Games",
+        "Story Adventures",
+        "Rewards & Achievements",
+        "Parent Dashboard",
+        "Learning Assistance",
+        "Cultural Connection",
+        "Child Safety & Parental Controls",
+        "Android, iOS and Web"
+      ],
+      "aliases": [
+        "kids",
+        "children",
+        "Tamil",
+        "English",
+        "ages 3–12",
+        "BrainBox",
+        "Quest"
+      ],
+      "path": "/products/portfolio/vanjal",
+      "tagline": "விளையாடு • கண்டுபிடி • முன்னேறு | Play • Discover • Progress",
+      "longDescription": "Vanjal Kutties (Vanjal குட்டீஸ்) brings learning to life through interactive games, exciting stories and playful challenges in Tamil and English. Inspired by Tamil culture, it encourages curiosity, creativity and confidence in young learners.",
+      "featureDetails": {
+        "Tamil & English Learning": "Explore lessons in two languages.",
+        "Interactive Brain Games": "Build thinking and problem-solving skills through BrainBox games.",
+        "Story Adventures": "Discover learning journeys through Quest adventures.",
+        "Rewards & Achievements": "Celebrate progress with stars, points and achievement levels.",
+        "Parent Dashboard": "Follow learning activities and manage settings.",
+        "Learning Assistance": "Access guidance based on approved educational content.",
+        "Cultural Connection": "Celebrate Tamil language and identity through learning.",
+        "Child Safety & Parental Controls": "Manage age-appropriate content settings and learning controls.",
+        "Android, iOS and Web": "Access the learning platform across mobile and web."
+      },
+      "sections": [
+        {
+          "title": "Play, Discover, Progress",
+          "text": "Children explore BrainBox games and Quest adventures, earn stars and rewards, and progress through learning levels at their own pace."
+        },
+        {
+          "title": "For parents",
+          "text": "Parents stay involved with activity tracking, learning controls and age-appropriate content settings."
+        },
+        {
+          "title": "Our mission",
+          "text": "To make joyful, accessible learning part of every child’s daily life while helping preserve and celebrate the Tamil language."
+        }
+      ]
+    },
+    {
+      "slug": "folkstride",
+      "name": "LIDER FolkStride",
+      "group": "lider",
+      "category": "HR and payroll",
+      "description": "Manage your workforce from hiring to retirement with an integrated HR and payroll platform that connects employees, managers and HR teams across web and mobile.",
+      "longDescription": "LIDER FolkStride is an integrated Human Resource Management System (HRMS) designed to simplify workforce management, streamline HR operations and improve the employee experience. From recruitment and onboarding to attendance, timesheets, payroll, project management, performance and final settlement, it brings the employee lifecycle together.",
+      "logo": "24-lider-folkstride.png",
+      "features": [
+        "Recruitment and employee onboarding",
+        "Employee records and document management",
+        "Attendance, shifts and timesheets",
+        "Project management",
+        "Leave and holiday management",
+        "Payroll and digital payslips",
+        "Expense claims and reimbursements",
+        "Performance appraisals",
+        "Training and development",
+        "Employee self-service",
+        "HR helpdesk and grievance management",
+        "Reports and analytics",
+        "Integrated LIDER Support",
+        "Web and mobile applications",
+        "Final settlement"
+      ],
+      "aliases": [
+        "HRMS",
+        "HR",
+        "payroll",
+        "timesheet",
+        "timesheets",
+        "project management",
+        "projects"
+      ],
+      "tagline": "Less Chasing. More Time to Lead.",
+      "alternativeTagline": "Simplify HR. Empower People. Grow Together.",
+      "previousSlugs": [
+        "hr-connect"
+      ],
+      "path": "/products/portfolio/folkstride"
+    },
+    {
+      "slug": "securegate",
+      "name": "LIDER SecureGate",
+      "group": "lider",
+      "category": "Community security",
+      "description": "LIDER SecureGate is an intelligent community management and security platform that brings visitor access, resident services, digital payments, security operations and community communication together in one application.",
+      "logo": "06-lider-securegate.png",
+      "features": [
+        "Visitor management and QR-based gate passes",
+        "Facial recognition and biometric access integration",
+        "Vehicle registration and parking management",
+        "Delivery and parcel management",
+        "Security patrol and attendance management",
+        "Emergency SOS and safety alerts",
+        "Domestic staff management",
+        "School bus management",
+        "Maintenance billing and online payments",
+        "Amenities booking and management",
+        "Complaints and service requests",
+        "Community events, notices and polls",
+        "AI-powered assistance",
+        "Multilevel administration and reporting",
+        "Multilingual support in English, Hindi, Tamil and Telugu"
+      ],
+      "aliases": [
+        "apartment",
+        "gate",
+        "residential",
+        "security"
+      ],
+      "path": "/products/portfolio/securegate",
+      "longDescription": "LIDER SecureGate is a smart community security, access control and residential management platform designed to improve safety, simplify daily operations and enhance the living experience of residents in gated communities, apartments, housing societies and residential townships. The platform connects residents, security personnel, property managers and administrators through a unified digital ecosystem, enabling real-time communication, visitor management, intelligent access control, emergency response and community administration.",
+      "tagline": "Smart Access. Stronger Security. Better Living."
+    },
+    {
+      "slug": "connect",
+      "name": "LIDER Connect",
+      "group": "lider",
+      "category": "Video collaboration",
+      "description": "LIDER Connect brings video meetings, calls, chat, shared boards and notes into one workspace. Whether you’re planning a project, reviewing a proposal or catching up with a colleague, your team can choose the right way to work together.",
+      "logo": "07-lider-connect.png",
+      "features": [
+        "Schedule video meetings",
+        "Make calls",
+        "Team chat threads",
+        "Shared boards",
+        "Meeting notes",
+        "AI-LConnect built-in AI assistant",
+        "Web, Android and iOS applications"
+      ],
+      "aliases": [
+        "video conferencing",
+        "AI-LConnect",
+        "android",
+        "ios",
+        "web"
+      ],
+      "path": "/products/portfolio/connect",
+      "tagline": "Meet • Collaborate • Achieve",
+      "longDescription": "LIDER Connect is available on the web, Android and iOS. A product of LIDER Technology Solutions Pvt Ltd.",
+      "sections": [
+        {
+          "title": "Bring people together",
+          "text": "Schedule a video meeting for a project review, make a call when a question needs a quick answer, or start a chat thread so colleagues can contribute when they’re available."
+        },
+        {
+          "title": "Give ideas a shared space",
+          "text": "Use a board to sketch a process, compare options or work through a question together. Capture decisions and next steps in shared notes so anyone joining the project later can understand what the team agreed and why."
+        },
+        {
+          "title": "Keep the conversation going",
+          "text": "After a meeting, return to the discussion, ask a follow-up question or share an update in chat. The built-in AI-LConnect assistant can help you draft a follow-up message or turn a rough idea into a starting point for your next discussion."
+        }
+      ],
+      "featureDetails": {
+        "Schedule video meetings": "Plan project reviews and team discussions.",
+        "Make calls": "Get quick answers from colleagues.",
+        "Team chat threads": "Keep discussions and follow-up updates together.",
+        "Shared boards": "Sketch processes and compare ideas as a team.",
+        "Meeting notes": "Record decisions and next steps in shared notes.",
+        "AI-LConnect built-in AI assistant": "Draft follow-up messages and develop rough ideas.",
+        "Web, Android and iOS applications": "Collaborate across supported devices."
+      }
+    },
+    {
+      "slug": "smartbiz",
+      "name": "LIDER SmartBiz",
+      "group": "lider",
+      "category": "Business management",
+      "description": "An AI-assisted business management platform for Indian MSMEs, designed to bring customer management, GST invoicing, purchases, inventory, finance, collections and reporting into one workspace.",
+      "logo": "19-lider-smartbiz.png",
+      "features": [
+        "Customer management",
+        "GST invoicing",
+        "Purchases and inventory",
+        "Finance and collections",
+        "Reporting",
+        "HR and payroll",
+        "Manufacturing",
+        "Construction projects",
+        "CRM automation",
+        "Online selling",
+        "Web and mobile interfaces",
+        "English, Tamil, Hindi and Telugu"
+      ],
+      "aliases": [
+        "MSME",
+        "business",
+        "GST",
+        "CRM",
+        "payroll"
+      ],
+      "tagline": "Run Your Business Smarter with AI.",
+      "company": "LIDER Technology Solutions Pvt Ltd",
+      "sections": [
+        {
+          "title": "For Indian MSMEs",
+          "text": "SmartBiz brings customer management, GST invoicing, purchasing, inventory, finance, collections and reporting into one AI-assisted workspace."
+        },
+        {
+          "title": "Connected business operations",
+          "text": "Its scope includes HR and payroll, manufacturing, construction projects, CRM automation and online selling."
+        },
+        {
+          "title": "Web and mobile",
+          "text": "Available through web and mobile interfaces in English, Tamil, Hindi and Telugu."
+        }
+      ],
+      "path": "/products/portfolio/smartbiz"
+    },
+    {
+      "slug": "gridone",
+      "name": "LIDER GridOne",
+      "group": "lider",
+      "category": "AI-powered energy management",
+      "description": "LIDER GridOne is India's vendor-neutral, AI-powered platform that helps solar installers and commercial buildings monitor, service and get more savings from their solar, batteries and EV chargers.",
+      "logo": "17-lider-gridone.webp",
+      "features": [
+        "Multi-site, multi-brand solar, battery, EV and meter monitoring",
+        "Live energy flow and daily, weekly and monthly savings in ₹",
+        "Fault alerts and offline mobile field-service tickets",
+        "AI savings recommendations with evidence and rupee values",
+        "English and Hindi AI assistant and electricity-bill explanation",
+        "White-label monthly PDF reports",
+        "Configurable tariffs, alert rules, layouts and languages"
+      ],
+      "aliases": [
+        "solar",
+        "energy",
+        "battery",
+        "ev",
+        "saas",
+        "web",
+        "ios",
+        "android"
+      ],
+      "tagline": "Energy, Intelligently Orchestrated.",
+      "alternativeTagline": "A product of LIDER",
+      "sections": [
+        {
+          "title": "Energy visibility for installers and buildings",
+          "text": "LIDER GridOne brings rooftop solar, batteries, EV chargers and meters from any brand onto one screen. Installers see their whole fleet's health, catch faults early and run service tickets from the field. Building owners see savings in rupees, understand their electricity bills and get advice on how to save more."
+        },
+        {
+          "title": "For solar and energy service teams",
+          "text": "Manage customer sites from one dashboard regardless of inverter or battery brand. Offline inverters, underperforming panels and unusual consumption trigger app, email or WhatsApp alerts that can become field-service tickets. Monthly reports can carry the installer's own logo."
+        },
+        {
+          "title": "For building owners",
+          "text": "Factories, offices, schools, hospitals and warehouses can see generation, grid use and savings calculated against their DISCOM tariff. The AI assistant explains bills from a photo and recommends actions with estimated monthly savings, such as cleaning panels, shifting loads into solar hours, reducing contract demand or moving EV charging outside peak hours."
+        },
+        {
+          "title": "Advisory by design",
+          "text": "GridOne advises and never controls equipment. It is designed for Indian tariffs, GST billing and data hosted in India. Available as SaaS on web, iOS and Android."
+        },
+        {
+          "title": "Who it serves",
+          "text": "Solar EPC and O&M companies and energy service companies are the initial audience, followed by commercial buildings, factories, apartment complexes and EV fleet operators. Utilities are a later audience."
+        }
+      ],
+      "path": "/products/portfolio/gridone"
+    },
+    {
+      "slug": "onechecktower",
+      "name": "OneCheckTower",
+      "group": "lider",
+      "category": "Service monitoring",
+      "description": "OneCheckTower is a centralized service monitoring platform developed for LIDER Technology Solutions Private Limited. It helps teams continuously monitor servers, websites, APIs and applications, including services hosted on Hostinger and Railway.",
+      "logo": "20-onechecktower.png",
+      "features": [
+        "24/7 monitoring",
+        "Live dashboard",
+        "Email alerts",
+        "Telegram alerts",
+        "Daily health reports",
+        "Incident management",
+        "Automatic recovery",
+        "Mobile-friendly dashboard"
+      ],
+      "featureDetails": {
+        "24/7 monitoring": "Regular health checks for registered services.",
+        "Live dashboard": "View service availability, response times and uptime.",
+        "Email alerts": "Receive downtime and recovery notifications.",
+        "Telegram alerts": "Receive immediate notifications on Telegram.",
+        "Daily health reports": "Receive a scheduled morning summary.",
+        "Incident management": "Track outages, timelines and resolution notes.",
+        "Automatic recovery": "Support controlled recovery actions where configured.",
+        "Mobile-friendly dashboard": "Access the dashboard from phones, tablets and desktops."
+      },
+      "aliases": [
+        "OCT",
+        "uptime",
+        "health checks",
+        "Hostinger",
+        "Railway",
+        "monitoring"
+      ],
+      "tagline": "Your Services. Always Watched.",
+      "alternateTaglines": [
+        "Monitor. Alert. Recover."
+      ],
+      "company": "LIDER Technology Solutions Private Limited",
+      "path": "/products/portfolio/onechecktower"
+    },
+    {
+      "slug": "inboxaiq",
+      "name": "InboxAIQ",
+      "group": "lider",
+      "category": "Customer engagement",
+      "description": "InboxAIQ by LIDER Technology Solutions is an AI-powered customer engagement platform that connects email, campaigns, leads, quotations, payments and follow-ups in one secure workspace.",
+      "logo": "14-inboxaiq.png",
+      "features": [
+        "Email",
+        "Campaigns",
+        "Leads",
+        "Quotations",
+        "Payments",
+        "Follow-ups"
+      ],
+      "aliases": [
+        "inbox",
+        "sales",
+        "customer engagement"
+      ],
+      "path": "/products/portfolio/inboxaiq",
+      "tagline": "Intelligent Email. Smarter Sales.",
+      "alternateTaglines": [
+        "AI Powered Customer Engagement",
+        "Connect. Engage. Convert.",
+        "Your Intelligent Business Inbox",
+        "From Inbox to Revenue"
+      ],
+      "company": "LIDER Technology Solutions Private Limited"
+    },
+    {
+      "slug": "anviora",
+      "name": "ANVIORA",
+      "group": "lider",
+      "category": "Eldercare coordination",
+      "description": "ANVIORA brings seniors, families, caregivers and healthcare providers together in one secure place, so the people you love are cared for even when you can't be there.",
+      "logo": "18-anviora.webp",
+      "features": [
+        "Medicine reminders and appointments",
+        "One-tap emergency SOS",
+        "Shared family care circles",
+        "Health readings, trends and care notes",
+        "Verified caregiver booking and payments",
+        "Provider patient, booking and staff management",
+        "AI care information in plain language",
+        "Consent-based access and biometric lock"
+      ],
+      "aliases": [
+        "eldercare",
+        "care",
+        "seniors",
+        "caregivers",
+        "android",
+        "ios",
+        "web"
+      ],
+      "tagline": "Care That Connects Generations.",
+      "company": "LIDER Technology Solutions Pvt Ltd",
+      "sections": [
+        {
+          "title": "For seniors",
+          "text": "A simple, large-text app offers medicine reminders, appointments and one-tap SOS. Available in English, Hindi and Tamil on Android, iOS and web."
+        },
+        {
+          "title": "For families",
+          "text": "See medicines taken or missed, health readings and trends, appointments and care notes. Invite relatives into a shared care circle and choose what each person can see."
+        },
+        {
+          "title": "Emergency SOS",
+          "text": "One press alerts the care circle with a location link and escalates automatically if no one responds. The local emergency number stays on screen. ANVIORA alerts family members and does not dispatch emergency services."
+        },
+        {
+          "title": "Trusted caregivers and providers",
+          "text": "Find and book verified caregivers and home-care services, pay securely and receive visit updates and notes. Clinicians, home-care agencies and senior-living facilities manage patients, bookings and staff with family consent."
+        },
+        {
+          "title": "AI care assistant",
+          "text": "The assistant answers everyday care questions in plain language and provides general information only. It never diagnoses, prescribes or changes medicines."
+        },
+        {
+          "title": "Privacy and security",
+          "text": "Health notes and documents are encrypted. Access is consent-based and biometric lock is supported. Screenshots are blocked on Android and screen content is hidden on iOS."
+        }
+      ],
+      "storeCopy": {
+        "appStoreSubtitle": "Elder care for your family",
+        "googlePlayShort": "Medicines, health, SOS and trusted caregivers for your parents, in one app."
+      },
+      "path": "/products/portfolio/anviora"
+    },
+    {
+      "slug": "paws-petal",
+      "name": "Paws Petal",
+      "group": "lider",
+      "category": "Pet owner app",
+      "description": "Paws Petal is a digital pet healthcare and care management application designed for pet owners. It brings pet health records, vaccinations, appointments, care reminders, veterinary consultations and pet care services into one convenient platform. Pet owners can manage multiple pets, share access with family members and carers, connect with verified service providers, and maintain a digital health history.",
+      "logo": "15-paws-petal.svg",
+      "features": [
+        "Pet Profiles",
+        "Health Records",
+        "Vaccination Reminders",
+        "Microchip Details",
+        "Appointments",
+        "Telemedicine",
+        "AI Health Support",
+        "Pet Services",
+        "Payments",
+        "Family Access",
+        "Lost & Found",
+        "Emergency Card",
+        "Notifications",
+        "Languages"
+      ],
+      "aliases": [
+        "pet healthcare",
+        "pet owners",
+        "veterinary"
+      ],
+      "tagline": "Every Pet. Every Care. One Place.",
+      "featureDetails": {
+        "Pet Profiles": "Digital profiles for dogs, cats and other pets",
+        "Health Records": "Medical history, vaccination and treatment records",
+        "Vaccination Reminders": "Clinician-confirmed schedules and reminders",
+        "Microchip Details": "Store and manage pet identification details",
+        "Appointments": "Request and manage appointments",
+        "Telemedicine": "Veterinary consultation workflows",
+        "AI Health Support": "Health information and guidance with professional escalation",
+        "Pet Services": "Discover hospitals, groomers, trainers and boarding centres",
+        "Payments": "Booking payments and receipts",
+        "Family Access": "Share scoped access with family and carers",
+        "Lost & Found": "Report and search for missing pets",
+        "Emergency Card": "Share essential pet information through an expiring link",
+        "Notifications": "SMS and email reminders",
+        "Languages": "13 launch languages for India"
+      },
+      "path": "/products/portfolio/paws-petal"
+    },
+    {
+      "slug": "paws-petal-plus",
+      "name": "Paws Petal+",
+      "group": "lider",
+      "category": "Pet-care organisation platform",
+      "description": "Paws Petal+ is the organisation edition of the Paws Petal platform. Veterinary clinics, animal hospitals, day-care centres, boarding facilities, groomers, trainers, shelters and other pet-care businesses can manage their work through a web console and staff app. It connects with the individual Paws Petal app so owners can receive booking updates and replies from their care providers.",
+      "logo": "16-paws-petal-plus.svg",
+      "features": [
+        "Organisation profiles and staff roles",
+        "Service catalogue and pricing",
+        "Booking confirmation, rescheduling and cancellation",
+        "Pet check-in and check-out",
+        "Client and pet records",
+        "Owner inbox and record corrections",
+        "Clinical records for verified clinicians",
+        "Teleconsultation queue and AI-draft review",
+        "Sensitive-action audit history",
+        "Web console and mobile staff app",
+        "13 supported languages"
+      ],
+      "aliases": [
+        "veterinary",
+        "hospital",
+        "clinic",
+        "day care",
+        "boarding",
+        "grooming",
+        "organisation",
+        "staff"
+      ],
+      "sections": [
+        {
+          "title": "For pet-care organisations",
+          "text": "Manage clients, pets, services, prices and bookings from the web console. Staff can confirm appointments, check pets in and out, and reply to owners."
+        },
+        {
+          "title": "Connected to Paws Petal",
+          "text": "Individuals use Paws Petal to manage their pets. Organisations use Paws Petal+ to communicate with owners and update bookings through the shared platform."
+        },
+        {
+          "title": "Web and staff access",
+          "text": "The web console supports team management, clinical records and teleconsultation workflows. The staff app provides today’s bookings, check-in and check-out, the owner inbox and client lookup."
+        },
+        {
+          "title": "Consent and role-based access",
+          "text": "Staff access is scoped to their organisation and role. Verified clinicians can write clinical records, and pet information is shared through authorised relationships or consent."
+        }
+      ],
+      "path": "/products/portfolio/paws-petal-plus"
+    }
+  ],
+  "banners": [
+    {
+      "image": "company-values",
+      "label": "Our values",
+      "title": "LIDER Core Values",
+      "description": "LIDER Technology Solutions Private Limited",
+      "values": "Leadership · Intelligence with Integrity · Diversity · Excellence · Respect",
+      "action": "Explore LIDER",
+      "path": "/about-us/lider"
+    },
+    {
+      "image": "impulz-school",
+      "label": "Digital education",
+      "title": "Impulz AI-Powered School LMS + ERP",
+      "description": "AI-powered school learning management and ERP in one platform.",
+      "action": "Explore school LMS",
+      "path": "/products/portfolio/school-lms"
+    },
+    {
+      "image": "lider-connect",
+      "label": "Video conferencing",
+      "title": "LIDER Connect",
+      "description": "Video conferencing and team collaboration for online meetings.",
+      "action": "Explore LIDER Connect",
+      "path": "/products/portfolio/connect"
+    },
+    {
+      "image": "lider-securegate",
+      "label": "Apartment gate management",
+      "title": "LIDER SecureGate",
+      "description": "Apartment gate security and management for residential communities.",
+      "action": "Explore SecureGate",
+      "path": "/products/portfolio/securegate"
+    },
+    {
+      "image": "impulz-medjee",
+      "label": "Exam preparation",
+      "title": "Impulz MEDJEE",
+      "description": "Prepare for NEET, JEE Main and JEE Advanced with the exam preparation app.",
+      "action": "Explore learning",
+      "path": "/products/portfolio/medjee"
+    }
+  ],
+  "supportUrl": "",
+  "about": {
+    "title": "Technology shaped by purpose",
+    "intro": "LIDER Technology Solutions Private Limited develops connected digital products and technology services for education, businesses and communities.",
+    "approach": "We bring software development, AI-assisted workflows, quality assurance and application support together to help organisations build and operate digital solutions.",
+    "portfolio": "Our portfolio includes the Impulz learning family and LIDER products for collaboration, security, business operations, care, energy and monitoring.",
+    "presence": "LIDER has a presence in India and Singapore. Chennai is our India head office, with another location in Kumbakonam. Our Singapore office is in Serangoon Central."
+  }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body style="font-family: Arial, Helvetica, sans-serif; background:#f5f7fa; padding:20px;">
+
+<div style="max-width:700px; margin:auto; background:#ffffff; padding:24px; border-radius:6px;">
+
+    <h2 style="color:#c0392b;">New Contact Enquiry</h2>
+
+    <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse:collapse;">
+
+        <tr style="background:#f9fafb;">
+            <td width="30%"><strong>Name</strong></td>
+            <td th:text="${name}"></td>
+        </tr>
+
+        <tr>
+            <td><strong>Email</strong></td>
+            <td th:text="${email}"></td>
+        </tr>
+
+        <tr style="background:#f9fafb;">
+            <td><strong>Phone</strong></td>
+            <td th:text="${phone}"></td>
+        </tr>
+
+        <tr>
+            <td><strong>Subject</strong></td>
+            <td th:text="${subject}"></td>
+        </tr>
+
+        <tr style="background:#f9fafb;">
+            <td><strong>Message</strong></td>
+            <td th:text="${message}"></td>
+        </tr>
+
+    </table>
+
+    <p style="margin-top:20px;">
+        Please review and respond to this enquiry.
+    </p>
+
+</div>
+
+</body>
+</html>
